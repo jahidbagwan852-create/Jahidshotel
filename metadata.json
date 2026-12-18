@@ -1,0 +1,6 @@
+{
+  "name": "JAHID HOTEL",
+  "description": "Warm and modern family restaurant in Natepute, Maharashtra offering authentic Indian cuisine, signature dum biryani, tandoori platters, and family dining.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
